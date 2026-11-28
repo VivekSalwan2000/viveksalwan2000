@@ -4,7 +4,7 @@
 
 <h1>Vivek Salwan</h1>
 
-<p><strong>Software Engineer</strong> · AI agent tooling · Android · Full-stack web</p>
+<p>AI agent tooling · Mobile · Full-stack web · Data</p>
 
 <p>
 <a href="https://www.linkedin.com/in/viveksalwan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -17,11 +17,11 @@
 
 ### `$` cat about.md
 
-Software engineer looking for full-time roles. I build end-to-end — AI-agent tools that work on the live web, Android apps, full-stack web platforms, and applied-ML experiments — and I care about the parts that usually get skipped: tests, CI pipelines, offline behaviour, and what the app does when the network drops or a website changes under it.
+I like building things end-to-end — AI-agent tools that work on the live web, Android apps, full-stack web platforms, and applied-ML experiments — and I care about the parts that usually get skipped: tests, CI pipelines, offline behaviour, and what the app does when the network drops or a website changes under it.
 
 ### `$` cat currently.md
 
-- Open to full-time Software Engineering roles — available to start immediately
+- Open to new opportunities — available to start immediately
 - Building AI-agent tools that read the live web: **[Stacks](https://github.com/VivekSalwan2000/stacks-mcp)** (an MCP server, published on npm) and **[Sage](https://github.com/VivekSalwan2000/sage)** (a scam checker in iMessage)
 - Best way to reach me: [LinkedIn](https://www.linkedin.com/in/viveksalwan/)
 
