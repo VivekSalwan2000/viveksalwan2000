@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/VivekSalwan2000/viveksalwan2000/main/assests/neofetch.svg" alt="Terminal neofetch card — ASCII portrait of Vivek Salwan alongside a summary of his background, stack, and projects" width="900"/>
+<img src="https://raw.githubusercontent.com/VivekSalwan2000/viveksalwan2000/main/assests/neofetch.svg" alt="Terminal neofetch card — ASCII portrait of Vivek Salwan alongside a summary of his stack and projects" width="900"/>
 
 <h1>Vivek Salwan</h1>
 
-<p><strong>Software Engineer</strong> · BSc Honours Computer Science (Co-op), Brock University</p>
+<p><strong>Software Engineer</strong> · AI agent tooling · Android · Full-stack web</p>
 
 <p>
 <a href="https://www.linkedin.com/in/viveksalwan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -17,12 +17,12 @@
 
 ### `$` cat about.md
 
-Recent Computer Science graduate from Brock University, looking for full-time software engineering roles. I build end-to-end — Android apps, full-stack web platforms, and applied-ML experiments — and I care about the parts that usually get skipped: tests, CI pipelines, offline behaviour, and what the app does when the network drops.
+Software engineer looking for full-time roles. I build end-to-end — AI-agent tools that work on the live web, Android apps, full-stack web platforms, and applied-ML experiments — and I care about the parts that usually get skipped: tests, CI pipelines, offline behaviour, and what the app does when the network drops or a website changes under it.
 
 ### `$` cat currently.md
 
 - Open to full-time Software Engineering roles — available to start immediately
-- Extending the Android and Firebase work from **NewsHub** and **Festify**
+- Building AI-agent tools that read the live web: **[Stacks](https://github.com/VivekSalwan2000/stacks-mcp)** (an MCP server, published on npm) and **[Sage](https://github.com/VivekSalwan2000/sage)** (a scam checker in iMessage)
 - Best way to reach me: [LinkedIn](https://www.linkedin.com/in/viveksalwan/)
 
 ### `$` ls tech-stack/
@@ -30,7 +30,13 @@ Recent Computer Science graduate from Brock University, looking for full-time so
 **Languages**
 
 <p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+**AI & Agents**
+
+<p>
+<img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/> <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/TinyFish-FF7A1A?style=flat-square" alt="TinyFish"/> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/>
 </p>
 
 **Mobile & Android**
@@ -42,7 +48,7 @@ Recent Computer Science graduate from Brock University, looking for full-time so
 **Web & Backend**
 
 <p>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX"/>
 </p>
 
 **Tools & Platforms**
@@ -52,6 +58,22 @@ Recent Computer Science graduate from Brock University, looking for full-time so
 </p>
 
 ### `$` ls projects/
+
+#### [Stacks](https://github.com/VivekSalwan2000/stacks-mcp) — give your AI agent a library card
+
+An MCP server that lets Claude, ChatGPT and other agents look things up at a public library: what's on the shelf at which branch, how long a hold would take, which branch is open, what's on this week. 14 typed tools read the library's website live through TinyFish (Search, Fetch, Browser, Agent, Monitor), passing real ids from one call to the next. When a site changes it fails loudly with a typed error, and a daily GitHub Actions canary checks every tool. Published on npm. · [▶ Demo](https://viveksalwan2000.github.io/stacks-mcp/demo.html) · [Interactive explorer](https://viveksalwan2000.github.io/stacks-mcp/architecture.html)
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/TinyFish-FF7A1A?style=flat-square" alt="TinyFish"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+#### [Sage](https://github.com/VivekSalwan2000/sage) — the scam checker that lives in iMessage
+
+Forward anything that feels off — a text, a screenshot, a voice note — and Sage investigates it on the live web and replies in about a minute with a clear verdict, the steps to take, and the sources it read. It searches for reports, reads the company's official pages, and sends an agent to check the real careers site. A trust layer in code drops any citation Sage didn't actually read and only allows a "Scam" verdict when there's evidence. · [▶ Demo](https://viveksalwan2000.github.io/sage/demo.html) · [Interactive explorer](https://viveksalwan2000.github.io/sage/architecture.html)
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun"/> <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/TinyFish-FF7A1A?style=flat-square" alt="TinyFish"/> <img src="https://img.shields.io/badge/iMessage-34C759?style=flat-square&logo=apple&logoColor=white" alt="iMessage"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
 #### [Festify](https://github.com/VivekSalwan2000/festify) — event discovery and ticketing
 

@@ -29,7 +29,7 @@
     </text>
 
     <text x="22" y="88" font-size="14" opacity="0">
-      <tspan fill="#bb9af7">OS............</tspan><tspan fill="#c0caf5"> Recent Computer Science Graduate</tspan>
+      <tspan fill="#bb9af7">OS............</tspan><tspan fill="#c0caf5"> Software Engineer</tspan>
       <animate attributeName="opacity" from="0" to="1" begin="0.14s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.6 0.2 1"/>
     </text>
 
@@ -39,7 +39,7 @@
     </text>
 
     <text x="22" y="132" font-size="14" opacity="0">
-      <tspan fill="#bb9af7">Languages......</tspan><tspan fill="#c0caf5"> Java, JavaScript, HTML/CSS</tspan>
+      <tspan fill="#bb9af7">Languages......</tspan><tspan fill="#c0caf5"> TypeScript, Java, JavaScript, HTML/CSS</tspan>
       <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.6 0.2 1"/>
     </text>
 
@@ -49,7 +49,7 @@
     </text>
 
     <text x="22" y="176" font-size="14" opacity="0">
-      <tspan fill="#bb9af7">Web/Backend....</tspan><tspan fill="#c0caf5"> Firebase · Node.js</tspan>
+      <tspan fill="#bb9af7">Web/Backend....</tspan><tspan fill="#c0caf5"> Node.js · Bun · Firebase · MCP</tspan>
       <animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.6 0.2 1"/>
     </text>
 
@@ -59,7 +59,7 @@
     </text>
 
     <text x="22" y="220" font-size="14" opacity="0">
-      <tspan fill="#bb9af7">Projects.......</tspan><tspan fill="#c0caf5"> Festify · NewsHub · VillageWar · +2 more</tspan>
+      <tspan fill="#bb9af7">Projects.......</tspan><tspan fill="#c0caf5"> Stacks · Sage · Festify · +4 more</tspan>
       <animate attributeName="opacity" from="0" to="1" begin="0.98s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.6 0.2 1"/>
     </text>
 
